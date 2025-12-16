@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    background-color: white;
+    padding: 0px;
+    width: 100%;
+    height: auto;
+    
+}
+
+
+.top{
+    display: flex;
+    padding: 5px 10px 0px 380px;
+    justify-content: right;
+    gap: 10px;  
+}
+.top a{
+    text-decoration: none;
+    color: white;
+    border: 2px solid black;
+    background-color: black;
+    font-size: 12px;
+}
+
+.container h1{
+    text-align: center;
+    font-family: "space-grotesk"sans-serif;
+    font-size: 180px;
+}
+.wr{
+    font-size: 13px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 0px 0px 0px 10px;
+    max-width: 150px;
+    position: relative;
+    top: 80px;   
+}
+.form{
+    display: grid;
+    padding: 0px 10px 30px 650px;
+    line-height: 30px;   
+}
+.on{
+    display: flex;
+    gap: 295px;
+}
+.inp{
+    display: flex;
+    gap: 20px;
+}
+.inp input{
+    width: 335px;
+}
+input{
+    border-top: transparent;
+    border-left: transparent;
+    border-right: transparent;
+    border-style: ridge;
+}
+.rad{
+    display: flex;
+    gap: 10px;
+}
+.form a{
+    text-decoration: none;
+    color: white;
+    max-width: 140px;
+    border: 2px solid black;
+    background-color: black;
+    border-radius: 7px;
+    display: flex;
+    justify-content: center;
+    font-size: 12px;
+}
+.grr{
+    background-color: green;
+    padding: 10px;
+    height: 70vh;
+}
+.grr h2{
+    font-size: 40px;
+    max-width: 600px;
+    position: relative;
+    left: 400px;
+    
+}
+.grr h1{
+    position: relative;
+    bottom: 70px;
+}
+.grr a{
+     text-decoration: none;
+    color: gray;
+    max-width: 120px;
+    border: 2px solid black;
+    background-color: black;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    font-size: 12px;
+    position: relative;
+    left: 407px;
+    top: 10px;
+}
+.bot{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 10px;
+    display: flex;
+    padding: 30px;
+    line-height: 20px;
+    gap: 300px;
+}.trd{
+    font-size: 10px;
+    padding: 0px 0px 0px 370px;
+    max-width: 500px;
+    position: relative;
+    bottom: 80px;
+    left: 800px;
+}
+

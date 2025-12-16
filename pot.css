@@ -1,0 +1,171 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 98%;
+    height: auto;
+    background-color: white;
+    border: 2px solid black;
+    margin: 15px;
+
+}
+a{
+    text-decoration: none;
+    border: 2px solid rgb(76, 114, 76);
+    color: burlywood;
+    background-color:  rgb(76, 114, 76);
+    padding: 3px;
+    border-radius: 4px;
+    
+}
+.top a{
+    position: relative;
+    bottom: 4px;
+}
+.top{
+    display: flex;
+    justify-content: right;
+    gap: 10px;
+    padding: 10px 10px;
+}
+.fi{
+    font-family: sans-serif;
+    font-size: 100px;
+    padding: 20px;
+}
+/* sec section */
+.sec{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0px 20px;
+}
+.sec p{
+    max-width: 800px;
+    font-size: 80px;
+    padding: 10px;
+}
+strong{
+    color: grey;
+}
+.bo h4{
+    font-size: 15px;
+    max-width: 100px;
+    text-align-last: center;
+    text-indent: 20px;
+}
+.bo{
+   display: flex;
+   gap: 42px;
+   font-family: 'Times New Roman', Times, serif;
+   font-size: 15px;
+   position: relative;
+   top: 250px;
+   right: 70px; 
+}
+.bo p{
+    color: rgb(76, 114, 76);
+}
+.ba{
+    position: relative;
+    bottom: 150px;
+    left: 150px;
+}
+/* 3rd section */
+.me img{
+    border-radius: 20px;
+}
+.me{
+    height: 350px;
+    padding: 30px 30px ;
+}
+.trd{
+    display: flex;
+    padding: 20px 0px 20px;    
+}
+.tr h3{
+    padding: 20px 0px 10px 80px;
+    font-size: 30px;
+    max-width: 280px;
+}
+.tr p{
+    font-size: 20px;
+    padding-left: 80px;
+    max-width: 400px;
+}
+/* 4th section */
+.for{
+    display: flex;
+    padding: 20px 68px;
+}
+.for h3{
+    font-size: 30px;
+    max-width: 100px;
+}
+.for p{
+    font-size: 20px;
+    max-width: 300px;
+}
+.fr{
+    padding-left: 68px;
+}
+/* 5th section */
+.five{
+    display: flex;
+    padding: 20px 68px;
+}
+.five h3{
+    font-size: 30px;
+    max-width: 140px;
+}
+.five p{
+    font-size: 20px;
+    max-width: 300px;
+}
+.fiv{
+    padding-left: 68px;
+}
+/* 6th section */
+.six{
+    display: flex;
+    padding: 20px 68px;
+}
+.six h3{
+    font-size: 30px;
+    max-width: 100px;
+}
+.six p{
+    font-size: 20px;
+    max-width: 300px;
+}
+.si{
+    padding-left: 68px;
+}
+/* last */
+.ov{
+    display: flex;
+     padding: 10px 0px 10px;
+     margin: 20px;
+}
+.fle{
+    display: grid;
+    margin: 26px;   
+}
+.las{
+     padding: 20px 50px;
+}
+.las h3{
+    font-size: 30px; 
+}
+.las p{
+    font-size: 20px;
+    max-width: 400px;
+}
+.lin{
+    display: flex;
+    position: relative;
+    top: 350px;
+}
+
+    
